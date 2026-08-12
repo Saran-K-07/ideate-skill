@@ -72,4 +72,4 @@ Issues and pull requests are welcome. Open an issue first for any substantial ch
 
 ## License
 
-MIT
+[MIT](./LICENSE)
